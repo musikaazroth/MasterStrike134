@@ -260,8 +260,17 @@ namespace MasterStrikes
         
         public static void PlaySoundAtActionProgress(this Agent agent, string clipName, float requiredProgress)
         {
-            if (agent.ActionProgress(requiredProgress))
-                MBSoundEvent.PlaySound(SoundEvent.GetEventIdFromString(clipName), agent.Position);
+            if (!agent.ActionProgress(requiredProgress))
+                return;
+
+            int soundId = SoundEvent.GetEventIdFromString(clipName);
+            if (soundId < 0)
+            {
+                InformationManager.DisplayMessage(new InformationMessage("MasterStrikes: sound not loaded: " + clipName));
+                return;
+            }
+
+            // Mission.Current.MakeSound(soundId, agent.Position, false, false, -1, -1);
         }
 
         //public static void SpawnBloodAtActionProgress(this Agent affected, Agent affector, float requiredProgress, sbyte boneIndex)
