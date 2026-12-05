@@ -5,3 +5,11 @@ C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStri
 C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.csproj.CoreCompileInputs.cache
 C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.dll
 C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.pdb
+C:\Users\AI\Downloads\MasterStrike134\bin\Release\MasterStrikes.dll
+C:\Users\AI\Downloads\MasterStrike134\bin\Release\MasterStrikes.pdb
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.csproj.AssemblyReference.cache
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.csproj.CoreCompileInputs.cache
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.sourcelink.json
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.dll
+C:\Users\AI\Downloads\MasterStrike134\obj\Release\MasterStrikes.pdb

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\AI\\Downloads\\Master-Strikes-master\\MasterStrikes\\MasterStrikes.csproj": {}
+    "C:\\Users\\AI\\Downloads\\MasterStrike134\\MasterStrikes.csproj": {}
   },
   "projects": {
-    "C:\\Users\\AI\\Downloads\\Master-Strikes-master\\MasterStrikes\\MasterStrikes.csproj": {
+    "C:\\Users\\AI\\Downloads\\MasterStrike134\\MasterStrikes.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AI\\Downloads\\Master-Strikes-master\\MasterStrikes\\MasterStrikes.csproj",
+        "projectUniqueName": "C:\\Users\\AI\\Downloads\\MasterStrike134\\MasterStrikes.csproj",
         "projectName": "MasterStrikes",
-        "projectPath": "C:\\Users\\AI\\Downloads\\Master-Strikes-master\\MasterStrikes\\MasterStrikes.csproj",
+        "projectPath": "C:\\Users\\AI\\Downloads\\MasterStrike134\\MasterStrikes.csproj",
         "packagesPath": "C:\\Users\\AI\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AI\\Downloads\\Master-Strikes-master\\MasterStrikes\\obj\\",
+        "outputPath": "C:\\Users\\AI\\Downloads\\MasterStrike134\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AI\\AppData\\Roaming\\NuGet\\NuGet.Config"
