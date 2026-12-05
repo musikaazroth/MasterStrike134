@@ -1,0 +1,7 @@
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\bin\Release\MasterStrikes.dll
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\bin\Release\MasterStrikes.pdb
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.csproj.AssemblyReference.cache
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.csproj.CoreCompileInputs.cache
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.dll
+C:\Users\AI\Downloads\Master-Strikes-master\MasterStrikes\obj\Release\MasterStrikes.pdb
